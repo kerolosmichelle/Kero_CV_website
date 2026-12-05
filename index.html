@@ -137,11 +137,11 @@ transition:color .35s ease,background-color .35s ease,border-color .35s ease,box
 /* projects: numbered index with a preview pane */
 .idx-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);align-items:start}
 .idx-rows{border-top:2px solid var(--ink)}
-.idx-row{display:flex;gap:14px;align-items:baseline;padding:17px 4px;border-bottom:1px solid var(--line);cursor:pointer;transition:padding-left .22s,color .22s;flex-wrap:wrap;outline:none}
+.idx-row{display:flex;gap:14px;align-items:baseline;padding:17px 4px;border-bottom:1px solid var(--line);cursor:pointer;transition:padding-left .22s,color .22s;flex-wrap:nowrap;outline:none}
 .idx-row:hover,.idx-row:focus,.idx-row.on{padding-left:14px;color:var(--acc)}
 .idx-row .n{font-family:"Space Mono",ui-monospace,monospace;font-size:11.5px;color:var(--mut);min-width:38px}
-.idx-row .t{font-size:clamp(16px,1.7vw,20px);font-weight:600;line-height:1.25}
-.idx-row .k{margin-left:auto;font-size:10.5px;color:var(--mut);text-align:right}
+.idx-row .t{font-size:clamp(16px,1.7vw,20px);font-weight:600;line-height:1.25;flex:1 1 auto;min-width:0}
+.idx-row .k{flex:0 0 auto;margin-left:12px;font-size:10.5px;color:var(--mut);text-align:right;white-space:nowrap}
 .idx-open{display:none;width:100%;margin-top:14px}
 .idx-open img{width:100%;display:block;border:2px solid var(--ink)}
 .idx-open p{color:var(--mut);font-size:14.5px;margin:12px 0 10px}
@@ -153,6 +153,7 @@ transition:color .35s ease,background-color .35s ease,border-color .35s ease,box
 .idx-pane .idx-links a{margin-right:16px;font-size:13.5px;border-bottom:1px solid var(--acc);padding-bottom:2px}
 @media(max-width:880px){
  .idx-wrap{grid-template-columns:1fr}
+ .idx-row{flex-wrap:wrap}
  .idx-pane{display:none}
  .idx-row .k{margin-left:0;width:100%;text-align:left;margin-top:4px}
 }
@@ -324,4 +325,4 @@ document.querySelectorAll('.rv').forEach(function(el,i){el.style.transitionDelay
 })();
 </script>
 </body>
-                                                                                                                                                                                                                                                                             </html>
+         </html>
