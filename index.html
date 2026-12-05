@@ -294,7 +294,6 @@ document.querySelectorAll('.rv').forEach(function(el,i){el.style.transitionDelay
   var rows=[].slice.call(document.querySelectorAll('.idx-row'));
   var pane=document.getElementById('idxPane');
   if(!pane||!rows.length)return;
-  function esc(t){return t}
   function fill(row){
     var o=row.querySelector('.idx-open'), im=o.querySelector('img');
     pane.innerHTML='<img src="'+im.getAttribute('src')+'" alt="'+im.getAttribute('alt')+'">'+
@@ -308,19 +307,21 @@ document.querySelectorAll('.rv').forEach(function(el,i){el.style.transitionDelay
     fill(row);
   }
   rows.forEach(function(row){
-    row.addEventListener('mouseenter',function(){pick(row)});
-    row.addEventListener('focus',function(){pick(row)});
     row.addEventListener('click',function(e){
       if(e.target.tagName==='A')return;
+      pick(row);
       if(window.innerWidth<=880){
-        var open=row.classList.contains('open');
+        var wasOpen=row.classList.contains('open');
         rows.forEach(function(r){r.classList.remove('open')});
-        if(!open)row.classList.add('open');
-      }else{pick(row)}
+        if(!wasOpen)row.classList.add('open');
+      }
+    });
+    row.addEventListener('keydown',function(e){
+      if(e.key==='Enter'||e.key===' '){e.preventDefault();row.click();}
     });
   });
   pick(rows[0]);
 })();
 </script>
 </body>
- </html>
+                                                                                                                                                                                                                                                                             </html>
