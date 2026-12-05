@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects in detail | Kerolos Michelle</title>
+<style>
+  :root{--bg:#0f0f10;--panel:#171719;--line:#2a2a2d;--ink:#ececec;--soft:#9a9a9f;--pink:#ff3d8b}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  .wrap{max-width:760px;margin:0 auto;padding:48px 24px 96px}
+  a{color:var(--pink)}
+  .back{font-size:13px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--soft)}
+  h1{font-size:34px;line-height:1.15;margin:18px 0 10px;letter-spacing:-.02em}
+  .lede{color:var(--soft);margin:0 0 40px;max-width:560px}
+  article{border-top:1px solid var(--line);padding:34px 0 6px}
+  h2{font-size:23px;margin:0 0 6px;letter-spacing:-.01em}
+  .tag{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+  p{margin:12px 0;color:#d3d3d6}
+  dl{display:grid;grid-template-columns:120px 1fr;gap:8px 18px;margin:18px 0 0;font-size:14.5px}
+  dt{color:var(--soft)}
+  dd{margin:0;color:#d3d3d6}
+  .why{margin-top:16px;font-size:14px;color:var(--soft);border-left:2px solid var(--pink);padding-left:12px}
+  footer{border-top:1px solid var(--line);margin-top:44px;padding-top:20px;font-size:14px;color:var(--soft)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">&larr; back to the portfolio</a>
+  <h1>Projects in detail</h1>
+  <p class="lede">Four projects that are not on the open web. Two are hardware or school work, and two are internal tools whose code stays private, so here is what each one is and what I did on it.</p>
+
+  <article id="floramove">
+    <span class="tag">Hardware &middot; school capstone</span>
+    <h2>FloraMove</h2>
+    <p>A plant-care robot that waters a plant when the soil moisture drops below a set level. It was a school capstone built by a team of three.</p>
+    <dl>
+      <dt>What it does</dt><dd>Reads soil moisture, drives a small pump, runs from a solar panel</dd>
+      <dt>Built with</dt><dd>Raspberry Pi Pico 2W, moisture sensor, 3D printed housing</dd>
+      <dt>My part</dt><dd>Hardware assembly and the control code on the Pico</dd>
+      <dt>Status</dt><dd>Finished for school, no public build or code</dd>
+    </dl>
+    <p class="why">There is no live demo because the project is a physical device, not a website.</p>
+  </article>
+
+  <article id="youthscience">
+    <span class="tag">Web platform &middot; school journal</span>
+    <h2>Youth Science Journal</h2>
+    <p>I was the web developer on the high board of our school's science journal, and worked on the platform that the team used to publish and manage articles.</p>
+    <dl>
+      <dt>What it is</dt><dd>Content platform for the journal's editors and writers</dd>
+      <dt>Built with</dt><dd>React, Node.js</dd>
+      <dt>My part</dt><dd>Front end and the API work behind it</dd>
+      <dt>Status</dt><dd>Internal school platform, not public</dd>
+    </dl>
+    <p class="why">The journal's platform belongs to the school team, so I do not publish its code or a public copy.</p>
+  </article>
+
+  <article id="parish">
+    <span class="tag">Mobile app &middot; church service</span>
+    <h2>Parish Family Compass</h2>
+    <p>An attendance app for the service in our church. Members check in with a QR code and the attendance data is shared with everyone who needs it.</p>
+    <dl>
+      <dt>What it does</dt><dd>QR check-in, attendance records, shared view of who attended</dd>
+      <dt>Built with</dt><dd>Supabase, JavaScript</dd>
+      <dt>My part</dt><dd>Built the app: database, check-in flow and screens</dd>
+      <dt>Status</dt><dd>In use, private code</dd>
+    </dl>
+    <p class="why">The app handles real attendance records for people in the church, so the code and the data stay private.</p>
+  </article>
+
+  <article id="results">
+    <span class="tag">Web app &middot; Python</span>
+    <h2>Results web app</h2>
+    <p>A Python web app that fetches student results and displays them in one clean page, so results can be looked up without digging through files.</p>
+    <dl>
+      <dt>What it does</dt><dd>Takes a student identifier, fetches the record, renders the result sheet</dd>
+      <dt>Built with</dt><dd>Python, Flask</dd>
+      <dt>My part</dt><dd>Built it end to end</dd>
+      <dt>Status</dt><dd>Internal tool, private code</dd>
+    </dl>
+    <p class="why">It reads real student records, so there is no public demo.</p>
+  </article>
+
+  <footer>
+    Kerolos Michelle &middot; <a href="mailto:kerolosmichelle171@gmail.com">kerolosmichelle171@gmail.com</a>
+  </footer>
+</div>
+</body>
+</html>
